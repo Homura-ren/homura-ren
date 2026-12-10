@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=89b4fa&amp;height=200&amp;section=header&amp;text=Hi,%20I%20am%20Homura&amp;fontSize=50&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Backend%20Engineer%20%7C%20AWS%20%26%20Cloud%20Infrastructure&amp;descAlignY=55&amp;descAlign=50&amp;v=2026" alt="Profile Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=89b4fa&amp;height=200&amp;section=header&amp;text=Hi,%20I%20am%20Homura&amp;fontSize=50&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Backend%20Engineer%20%7C%20AWS%20%26amp%3B%20Cloud%20Infrastructure&amp;descAlignY=55&amp;descAlign=50&amp;v=2026" alt="Profile Header" />
 
   <p><em>Building fault-tolerant, scalable backend systems and cloud infrastructure with Python, FastAPI, and Terraform.</em></p>
   
