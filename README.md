@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=89b4fa&amp;height=200&amp;section=header&amp;text=Hi,%20I%20am%20Homura&amp;fontSize=50&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Backend%20Engineer%20%7C%20AWS%20%26amp%3B%20Cloud%20Infrastructure&amp;descAlignY=55&amp;descAlign=50&amp;v=2026" alt="Profile Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=89b4fa&amp;height=200&amp;section=header&amp;text=Hi,%20I%20am%20Homura&amp;fontSize=50&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Backend%20Engineer%20%7C%20AWS%20%26%20Cloud%20Infrastructure&amp;descAlignY=55&amp;descAlign=50&amp;v=2026" alt="Profile Header" />
 
   <p><em>Building fault-tolerant, scalable backend systems and cloud infrastructure with Python, FastAPI, and Terraform.</em></p>
   
@@ -21,10 +21,10 @@ I am a Backend Engineer specializing in building fault-tolerant, scalable backen
 
 | Category | Technologies |
 | --- | --- |
-| **Backend & API** | ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB) ![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy_2.0-0D1117?style=for-the-badge&logo=python&logoColor=D7191C) ![Alembic](https://img.shields.io/badge/Alembic-0D1117?style=for-the-badge&logo=python&logoColor=D7191C) ![pytest](https://img.shields.io/badge/pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC) |
+| **Backend &amp; API** | ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB) ![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy_2.0-0D1117?style=for-the-badge&logo=python&logoColor=D7191C) ![Alembic](https://img.shields.io/badge/Alembic-0D1117?style=for-the-badge&logo=python&logoColor=D7191C) ![pytest](https://img.shields.io/badge/pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC) |
 | **Database** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1) |
-| **Tools & DevOps** | ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624) ![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=4EAA25) |
-| **Cloud & Infrastructure** | ![AWS](https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900) ![Terraform](https://img.shields.io/badge/Terraform-0D1117?style=for-the-badge&logo=terraform&logoColor=844FBA) ![LocalStack](https://img.shields.io/badge/LocalStack-0D1117?style=for-the-badge&logo=localstack&logoColor=00FFCC) |
+| **Tools &amp; DevOps** | ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624) ![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=4EAA25) |
+| **Cloud &amp; Infrastructure** | ![AWS](https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900) ![Terraform](https://img.shields.io/badge/Terraform-0D1117?style=for-the-badge&logo=terraform&logoColor=844FBA) ![LocalStack](https://img.shields.io/badge/LocalStack-0D1117?style=for-the-badge&logo=localstack&logoColor=00FFCC) |
 | **Languages** | ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB) ![Golang](https://img.shields.io/badge/Go-0D1117?style=for-the-badge&logo=go&logoColor=00ADD8) |
 
 ---
@@ -38,14 +38,14 @@ I am a Backend Engineer specializing in building fault-tolerant, scalable backen
 *   Isolated application and database tiers across private subnets behind AWS WAF, achieving defense-in-depth network segmentation.
 *   Offloaded static asset delivery to CloudFront with origin access controls and encrypted secrets management via SOPS, reducing origin compute load and securing IaC state.
 
-#### 🧹 [AWS Cost Hygiene & FinOps Automation](https://github.com/homura-ren/Multi-Cloud-Cost-Hygiene-Automation)
+#### 🧹 [AWS Cost Hygiene &amp; FinOps Automation](https://github.com/homura-ren/Multi-Cloud-Cost-Hygiene-Automation)
 > **Tech Stack:** `LocalStack`, `Terraform`, `Python`, `GitHub Actions`, `AWS (EC2, EBS, S3, VPC)`
 
 *   Enabled zero-cost local infrastructure testing by emulating EC2, EBS, S3, and VPC workflows with LocalStack and Terraform prior to AWS deployment.
 *   Reduced risk of orphaned cloud resources by building a Python janitor CLI that detects idle assets (unattached EBS, stopped EC2, unassociated EIPs) with dry-run safety and Protected-tag skip.
 *   Automated `terraform fmt`, `validate`, `tflint`, and dry-run janitor audits in GitHub Actions, blocking misconfigured or untagged resource changes before merge.
 
-#### 🛡️ [RankGuard – Async Transaction Processor & Leaderboard](https://github.com/homura-ren/RankGuard)
+#### 🛡️ [RankGuard – Async Transaction Processor &amp; Leaderboard](https://github.com/homura-ren/RankGuard)
 > **Tech Stack:** `Python`, `FastAPI`, `PostgreSQL`, `SQLAlchemy 2.0`, `Alembic`, `Docker Compose`, `pytest`
 
 *   Prevented double-spending under concurrent requests by implementing idempotency keys and row-level PostgreSQL locking (`SELECT FOR UPDATE`) in an async FastAPI service.
@@ -62,8 +62,8 @@ SRKR Engineering College, Andhra Pradesh, India (2023–2027, Expected May 2027)
 ---
 
 ### 📜 Certifications
-*   **AI-Powered Cloud Engineer & AWS Cloud Fundamentals** — EduSkills Foundation
-*   **CyberSecurity & Software Testing** — NPTEL
+*   **AI-Powered Cloud Engineer &amp; AWS Cloud Fundamentals** — EduSkills Foundation
+*   **CyberSecurity &amp; Software Testing** — NPTEL
 *   **Advanced SQL** — HackerRank
 *   **Google Project Management** — Coursera
 
