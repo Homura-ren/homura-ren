@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=89b4fa&amp;height=200&amp;section=header&amp;text=Hi,%20I%20am%20Homura%20%E7%82%8E&amp;fontSize=50&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Backend%20Engineer%20%7C%20AWS%20%26%20Cloud%20Infrastructure&amp;descAlignY=55&amp;descAlign=50&amp;v=2026" alt="Profile Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=89b4fa&amp;height=200&amp;section=header&amp;text=Hi,%20I%20am%20Homura%20%E7%82%8E&amp;fontSize=50&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Backend%20Engineer%20%7C%20AWS%20%26amp%3B%20Cloud%20Infrastructure&amp;descAlignY=55&amp;descAlign=50&amp;v=2026" alt="Profile Header" />
 
   <p><em>Building fault-tolerant, scalable backend systems and cloud infrastructure with Python, FastAPI, and Terraform.</em></p>
   
@@ -62,10 +62,16 @@ SRKR Engineering College, Andhra Pradesh, India (2023–2027, Expected May 2027)
 ---
 
 ### 📜 Certifications
-*   **AI-Powered Cloud Engineer &amp; AWS Cloud Fundamentals** — EduSkills Foundation
-*   **CyberSecurity &amp; Software Testing** — NPTEL
-*   **Advanced SQL** — HackerRank
-*   **Google Project Management** — Coursera
+*   [NPTEL CyberSecurity](https://nptel.ac.in/noc/E_Certificate/NPTEL25CS120S65310101810650629) — NPTEL
+*   [NPTEL Software Testing](https://nptel.ac.in/noc/E_Certificate/NPTEL25CS113S25310089010650629) — NPTEL
+*   [Credly Profile](https://www.credly.com/users/mohankiran07) — Credly
+*   [AI-Powered Cloud Engineer](https://certificate.eduskillsfoundation.org/verify/4d6c9ddc4847b75c885f/4d6c9ddc4847b75c885f) — EduSkills Foundation
+*   [AWS Cloud Fundamentals](https://aictecert.eduskillsfoundation.org/pages/home/verify.php?cert=506c51bebf5346e89556de98be1e44ce) — EduSkills Foundation
+*   [Google AIML](https://aictecert.eduskillsfoundation.org/pages/home/verify.php?cert=62155c4f9c28fdb50f81b35d7f1dfe3a) — EduSkills Foundation
+*   [HackerRank SQL (Advanced)](https://www.hackerrank.com/certificates/e0bfd3d447c0) — HackerRank
+*   [EdX Data Analysis](https://courses.edx.org/certificates/58ec6b0d856f4649952df63980273ecd) — EdX
+*   [EdX PowerBI](https://courses.edx.org/certificates/660fdd73a16a4cb5bade011d40915ae1) — EdX
+*   [Google Project Management](https://coursera.org/verify/6D9HTS2HRFHG) — Coursera
 
 ---
 
