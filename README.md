@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=89b4fa&amp;height=200&amp;section=header&amp;text=Hi,%20I%20am%20Homura&amp;fontSize=50&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Backend%20Engineer%20%7C%20AWS%20%26%20Cloud%20Infrastructure&amp;descAlignY=55&amp;descAlign=50&amp;v=2026" alt="Profile Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=89b4fa&amp;height=200&amp;section=header&amp;text=Hi,%20I%20am%20Homura%20%E7%82%8E&amp;fontSize=50&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Backend%20Engineer%20%7C%20AWS%20%26%20Cloud%20Infrastructure&amp;descAlignY=55&amp;descAlign=50&amp;v=2026" alt="Profile Header" />
 
   <p><em>Building fault-tolerant, scalable backend systems and cloud infrastructure with Python, FastAPI, and Terraform.</em></p>
   
@@ -31,12 +31,12 @@ I am a Backend Engineer specializing in building fault-tolerant, scalable backen
 
 ### 🚀 Featured Projects
 
-#### 🌐 [AWS Scalable Web Architecture (Vocal4Local Migration)](https://github.com/homura-ren/AWS-Scalable-Web-Architecture)
-> **Tech Stack:** `AWS (Route 53, CloudFront, ALB, ASG, RDS Multi-AZ)`, `Terraform`, `SOPS`
+#### 🛡️ [RankGuard – Async Transaction Processor &amp; Leaderboard](https://github.com/homura-ren/RankGuard)
+> **Tech Stack:** `Python`, `FastAPI`, `PostgreSQL`, `SQLAlchemy 2.0`, `Alembic`, `Docker Compose`, `pytest`
 
-*   Re-architected a monolithic web app into a fault-tolerant 3-tier AWS environment using Terraform, deploying Auto Scaling Groups and Multi-AZ RDS across 2 Availability Zones.
-*   Isolated application and database tiers across private subnets behind AWS WAF, achieving defense-in-depth network segmentation.
-*   Offloaded static asset delivery to CloudFront with origin access controls and encrypted secrets management via SOPS, reducing origin compute load and securing IaC state.
+*   Prevented double-spending under concurrent requests by implementing idempotency keys and row-level PostgreSQL locking (`SELECT FOR UPDATE`) in an async FastAPI service.
+*   Enabled multi-factor scoring (earn, spend, bonus) by implementing materialized rank computation with atomic SQLAlchemy snapshot updates.
+*   Automated schema migrations with Alembic across Docker Compose environments and built an integration test suite verifying race-condition safety and rollback behavior.
 
 #### 🧹 [AWS Cost Hygiene &amp; FinOps Automation](https://github.com/homura-ren/Multi-Cloud-Cost-Hygiene-Automation)
 > **Tech Stack:** `LocalStack`, `Terraform`, `Python`, `GitHub Actions`, `AWS (EC2, EBS, S3, VPC)`
@@ -45,12 +45,12 @@ I am a Backend Engineer specializing in building fault-tolerant, scalable backen
 *   Reduced risk of orphaned cloud resources by building a Python janitor CLI that detects idle assets (unattached EBS, stopped EC2, unassociated EIPs) with dry-run safety and Protected-tag skip.
 *   Automated `terraform fmt`, `validate`, `tflint`, and dry-run janitor audits in GitHub Actions, blocking misconfigured or untagged resource changes before merge.
 
-#### 🛡️ [RankGuard – Async Transaction Processor &amp; Leaderboard](https://github.com/homura-ren/RankGuard)
-> **Tech Stack:** `Python`, `FastAPI`, `PostgreSQL`, `SQLAlchemy 2.0`, `Alembic`, `Docker Compose`, `pytest`
+#### 🌐 [AWS Scalable Web Architecture (Vocal4Local Migration)](https://github.com/homura-ren/AWS-Scalable-Web-Architecture)
+> **Tech Stack:** `AWS (Route 53, CloudFront, ALB, ASG, RDS Multi-AZ)`, `Terraform`, `SOPS`
 
-*   Prevented double-spending under concurrent requests by implementing idempotency keys and row-level PostgreSQL locking (`SELECT FOR UPDATE`) in an async FastAPI service.
-*   Enabled multi-factor scoring (earn, spend, bonus) by implementing materialized rank computation with atomic SQLAlchemy snapshot updates.
-*   Automated schema migrations with Alembic across Docker Compose environments and built an integration test suite verifying race-condition safety and rollback behavior.
+*   Re-architected a monolithic web app into a fault-tolerant 3-tier AWS environment using Terraform, deploying Auto Scaling Groups and Multi-AZ RDS across 2 Availability Zones.
+*   Isolated application and database tiers across private subnets behind AWS WAF, achieving defense-in-depth network segmentation.
+*   Offloaded static asset delivery to CloudFront with origin access controls and encrypted secrets management via SOPS, reducing origin compute load and securing IaC state.
 
 ---
 
