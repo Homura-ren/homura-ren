@@ -6,7 +6,7 @@
   
   <a href="https://linkedin.com/in/mohankira07"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:mohankira07@protonmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=protonmail&amp;logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/homura-ren"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/></a>
+  <a href="https://mohankiran.carrd.co/"><img src="https://img.shields.io/badge/Portfolio-89b4fa?style=for-the-badge&amp;logo=carrd&amp;logoColor=white" alt="Portfolio"/></a>
 
 </div>
 
@@ -21,11 +21,11 @@ I am a Backend Engineer specializing in building fault-tolerant, scalable backen
 
 | Category | Technologies |
 | --- | --- |
-| **Backend &amp; API** | ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB) ![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy_2.0-0D1117?style=for-the-badge&logo=python&logoColor=D7191C) ![Alembic](https://img.shields.io/badge/Alembic-0D1117?style=for-the-badge&logo=python&logoColor=D7191C) ![pytest](https://img.shields.io/badge/pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC) |
+| **Backend &amp; API** | ![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy_2.0-0D1117?style=for-the-badge&logo=python&logoColor=D7191C) ![Alembic](https://img.shields.io/badge/Alembic-0D1117?style=for-the-badge&logo=python&logoColor=D7191C) ![pytest](https://img.shields.io/badge/pytest-0D1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC) |
 | **Database** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1) |
-| **Tools &amp; DevOps** | ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624) ![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=4EAA25) |
+| **Tools &amp; DevOps** | ![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=2088FF) ![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED) ![Docker Compose](https://img.shields.io/badge/Docker_Compose-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624) |
 | **Cloud &amp; Infrastructure** | ![AWS](https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900) ![Terraform](https://img.shields.io/badge/Terraform-0D1117?style=for-the-badge&logo=terraform&logoColor=844FBA) ![LocalStack](https://img.shields.io/badge/LocalStack-0D1117?style=for-the-badge&logo=localstack&logoColor=00FFCC) |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB) ![Golang](https://img.shields.io/badge/Go-0D1117?style=for-the-badge&logo=go&logoColor=00ADD8) |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB) ![Golang](https://img.shields.io/badge/Go-0D1117?style=for-the-badge&logo=go&logoColor=00ADD8) ![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=A8B9CC) ![Lua](https://img.shields.io/badge/Lua-0D1117?style=for-the-badge&logo=lua&logoColor=2C2D72) ![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnu-bash&logoColor=4EAA25) ![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00) |
 
 ---
 
@@ -54,6 +54,17 @@ I am a Backend Engineer specializing in building fault-tolerant, scalable backen
 
 ---
 
+### 📊 Data Analysis &amp; Visualization
+
+#### 📈 [IPL Cricket Data Analytics &amp; Visualization](https://github.com/homura-ren/IPL_Analysis)
+> **Tech Stack:** `Python (Pandas, NumPy)`, `Jupyter Notebook`, `Power BI`, `Matplotlib`, `Seaborn`
+
+*   Performed exploratory data analysis on IPL matches and deliveries datasets using Pandas and NumPy across 6+ visualization dimensions including team performance, player statistics, and venue trends.
+*   Built interactive Power BI dashboards for season distributions, top performers, match outcome patterns, and toss impact analysis.
+*   Used Jupyter Notebook for iterative analysis, data cleaning, and statistical modeling with visualizations using Matplotlib and Seaborn.
+
+---
+
 ### 🎓 Education
 **B.Tech in Computer Science and Engineering**  
 SRKR Engineering College, Andhra Pradesh, India (2023–2027, Expected May 2027)  
@@ -78,6 +89,18 @@ SRKR Engineering College, Andhra Pradesh, India (2023–2027, Expected May 2027)
 ### 🏆 Achievements
 *   **TCS Digital Systems Engineer Offer** — Secured through competitive on-campus recruitment (Top-tier package).
 *   **NPTEL Gold Medalist — Cyber Security** — Awarded Elite + Gold Medal certification by NPTEL/IIT in Cyber Security (Top Percentile).
+
+---
+
+### ⚡ Dynamic Metrics &amp; Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SoulByte07&amp;layout=pie&amp;langs_count=8&amp;theme=catppuccin_mocha&amp;bg_color=00000000&amp;hide_border=true" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SoulByte07&amp;show_icons=true&amp;hide_rank=true&amp;theme=catppuccin_mocha&amp;bg_color=00000000&amp;hide_border=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SoulByte07&amp;theme=catppuccin_mocha&amp;background=00000000&amp;hide_border=true" alt="GitHub Streak" width="48%" />
+</p>
 
 ---
 
