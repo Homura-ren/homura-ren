@@ -108,5 +108,5 @@ SRKR Engineering College, Andhra Pradesh, India (2023–2027, Expected May 2027)
 *   **Open to:** Backend API design collaborations, cloud infrastructure projects, and internship opportunities.
 *   **LinkedIn:** [linkedin.com/in/mohankira07](https://linkedin.com/in/mohankira07)
 *   **Email:** [mohankira07@protonmail.com](mailto:mohankira07@protonmail.com)
-*   **Signal** [Homura.07](https://signal.me/#eu/YDhg0MDChhlGF3I2-MMTdWZKxD5RHDIOI4kUkamW1bSkGs3tI5tCYKWtVEv4rj01)
+*   **Signal:** [Homura.07](https://signal.me/#eu/YDhg0MDChhlGF3I2-MMTdWZKxD5RHDIOI4kUkamW1bSkGs3tI5tCYKWtVEv4rj01)
 *   **HackerRank:** [hackerrank.com/profile/SoulByte07](https://www.hackerrank.com/profile/SoulByte07)
